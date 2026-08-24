@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Poppins', sans-serif;
+  --font-family-sans: 'Poppins', sans-serif;
+}
+
+@layer base {
+  *, ::before, ::after {
+    font-family: 'Poppins', sans-serif !important;
+  }
+
+  html, body {
+    font-family: 'Poppins', sans-serif !important;
+  }
+
+  input, button, textarea, select {
+    font-family: 'Poppins', sans-serif !important;
+  }
+}
+
+/* Smooth custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

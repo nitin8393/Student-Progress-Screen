@@ -1,0 +1,6 @@
+{
+  "name": "StudyFlow - GCSE Biology Progress",
+  "description": "AI-powered student progress dashboard for UK GCSE Biology (AQA), tracking topic mastery and guiding next revision actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
