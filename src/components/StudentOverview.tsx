@@ -62,7 +62,7 @@ export const StudentOverview: React.FC<StudentOverviewProps> = ({ student }) => 
           <div className="mt-5 sm:mt-6">
             <button
               onClick={handleScrollToProgress}
-              className="inline-flex items-center justify-center h-[42px] px-6 rounded-[50px] bg-[#00000] hover:bg-[#00000] active:scale-[0.98] text-white text-[13px] sm:text-[14px] font-semibold tracking-wide shadow-md shadow-navy-950/10 hover:shadow-lg transition-all duration-200 cursor-pointer"
+              className="inline-flex items-center justify-center h-[42px] px-6 rounded-[50px] bg-[#000000] hover:bg-[#00000] active:scale-[0.98] text-white text-[13px] sm:text-[14px] font-normal tracking-wide shadow-md shadow-navy-950/10 hover:shadow-lg transition-all duration-200 cursor-pointer"
             >
               View progress
             </button>
